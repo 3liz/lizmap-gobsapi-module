@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.10.1 - 2026-11-30
+
 Bug fixes
 * Synchronisation: without `requestSyncDate`, observations deleted or modified just before the request are not missed anymore
 
